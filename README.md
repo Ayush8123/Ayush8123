@@ -6,7 +6,7 @@
 ## 🚀 About Me  
 🎓 3rd year CSE undergrad @ Nirma University (Scholarship Holder | CGPA: 8.74)  
 🏆 HackaMinED 2026 winnner in DyuLabs Track 
-🤖 Building with AI Agents, LLMs, Deep Learning, and GenAI  
+🤖 Building scalable backend systems and full-stack applications  
 🌐 Executive member @ Computer society of india, Nirma University  
 💬 Always open to collaborations, hackathons, and impactful tech  
 
