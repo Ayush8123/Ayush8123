@@ -1,5 +1,5 @@
 # Hey there! I'm Ayush Shah 👋  
-### AI/ML & Full Stack Developer  
+### data science enthusiast & Full Stack Developer  
 
 ---
 
